@@ -48,10 +48,17 @@
         </div>
         <div class="hero-visual reveal">
           <div class="portrait-frame">
-            <!-- 강사 사진을 assets/profile.jpg 파일로 저장하면 자동 표시됩니다. -->
-            <img src="assets/profile.jpg" alt="그림책 통합교육 강사 안수영 프로필 사진"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-            <div class="portrait-placeholder"><span>나비쌤</span><small>강사 프로필 사진을<br>assets/profile.jpg에 넣어주세요.</small></div>
+            <div class="portrait-card-inner">
+              <div class="portrait-name">
+                <span>나비쌤</span>
+                <small>그림책 통합교육 강사<br>안수영</small>
+              </div>
+              <img
+                src="https://raw.githubusercontent.com/swimming4040-sudo/suyoungAn/refs/heads/main/image/a.jpg"
+                alt="나비쌤 안수영 강사 프로필 사진"
+                loading="eager"
+                onerror="this.style.display='none'; this.parentElement.classList.add('image-failed');">
+            </div>
           </div>
           <div class="portrait-note"><span class="note-flower">✳</span><span>책 한 권의 따뜻한 힘을<br><strong>함께 나눕니다.</strong></span></div>
           <div class="hero-stamp">READ<br>PLAY<br>GROW</div>
